@@ -1,23 +1,3 @@
-/*import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Food from "./food-inventory/food";
-
-function App() {
-  return (
-    <BrowserRouter basename="/food-inventory">
-     <Routes>
-        <Route path="/" element={<Food />} />
-        <Route path="/food/:id" element={<Food />} />
-        <Route path="/add-blog" element={<Food />} />
-        <Route path="/menu" element={<Food />} />
-        <Route path="/edit/:id" element={<Food />} />
-      </Routes>
-    </BrowserRouter>
-  );
-}
-
-export default App;*/
-
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Food from "./food-inventory/food";
